@@ -1,0 +1,85 @@
+#  __                  _            _   ___
+#  / _\_   _ _ ____   _(_)_   ____ _| | / __\ ___   ___  _ __ ___
+#  \ \| | | | '__\ \ / / \ \ / / _` | |/__\/// _ \ / _ \| '_ ` _ \
+#  _\ \ |_| | |   \ V /| |\ V / (_| | / \/  \ (_) | (_) | | | | | |
+#  \__/\__,_|_|    \_/ |_| \_/ \__,_|_\_____/\___/ \___/|_| |_| |_|
+# SURVIVALBOOM NETWORK 2026 | Ukrainian Translation |  https://survivalboom.net
+#
+
+#
+# SurvivalBoomAPI
+#
+
+sbapi.prefix: "<gradient:#084CFB:#ADF3FD><bold>SBAPI &8|&r"
+
+### COMMAND ###
+
+sbapi.command.error: "$[sbapi.prefix] Йой! Сталась внутрішня помилка при виконанні команди. От халепа!"
+sbapi.command.no-permission: "&c| &fУ вас немає прав для виконання цієї команди. &o&7({permission})"
+
+sbapi.command.argument.invalid: "&cНеправильне значення &n{input} &cаргументу &n{argument}&c."
+sbapi.command.argument.suggestion-error: |
+  $[sbapi.prefix] Сталась помилка при спробі згенерувати підказки. От халепа!
+  &c{error}
+
+sbapi.command.argument.file.not-exist: "&cФайл &n{input} &cне існує."
+sbapi.command.argument.file.not-file: "&cФайл &n{input} &cне є файлом."
+
+# /sbapi registry list
+sbapi.command.registry.list.loading: "$[sbapi.prefix] Скануємо реєстр..."
+sbapi.command.registry.list.format: "&3> &a{key} &7- &2{value}"
+
+# /sbapi scheduler list
+sbapi.command.scheduler.loading: "$[sbapi.prefix] Скануємо реєстр..."
+sbapi.command.scheduler.format: "&3> &a{task}"
+
+# /sbapi menu open <menu>
+sbapi.command.menu.open.self: "$[sbapi.prefix] Відкриваємо &a{menu}&f..."
+sbapi.command.menu.open.other: "$[sbapi.prefix] Відкриваємо &a{menu} &fдля гравця &a{player.name}&f."
+sbapi.command.menu.open.console: "$[sbapi.prefix] Ви намагаєтесь відкрити меню з консолі. Подумайте над своїми життєвими рішеннями."
+
+# /sbapi action perform <player> <action> [arguments]
+sbapi.command.action.perform.args-required: "$[sbapi.prefix] Дія &c{action} &fвимагає аргументи."
+sbapi.command.action.perform.invalid: |
+  $[sbapi.prefix] Йойки! Схоже ви вказали невірні аргументи.
+  &c{error}
+sbapi.command.action.perform.run: "$[sbapi.prefix] Виконуємо дію на гравцеві &a{player.name}&f...|"
+
+### MENU ###
+
+sbapi.menu.crash:
+  $[sbapi.prefix] Кабум! Схоже, що меню &e{id} &fтільки що крашнулось! Капут :(
+  &c{error}
+  
+### CHAT ###
+
+sbapi.chat.not-found: "$[sbapi.prefix] Доступний чат не знайдено. Щось пішло не так?"
+sbapi.chat.error: |
+  $[sbapi.prefix] Сталась помилка при спробі надіслати ваше повідомлення. От халепа!
+  &c{error}
+  
+#
+# SurvivalBoomTranslations
+#
+
+sbtr.prefix: "<gradient:#084CFB:#ADF3FD><bold>SBTR &8|&r"
+
+### COMMAND ###
+
+# /translation
+sbtr.command.translation.show: "&b| &fВаш поточний переклад: &b{translation.displayName}&f."
+sbtr.command.translation.set: "&a| &fВстановлено переклад: &b{translation.displayName}&f."
+
+# /sbtr translation list
+sbtr.command.translation.list.loading: "[$sbtr.prefix] Завантажуємо дані з реєстру..."
+sbtr.command.translation.list.none: "[$sbtr.prefix] Ніяких перекладів наразі не існує. Але ви завжди можете це змінити!"
+sbtr.command.translation.list.format: "[$sbtr.prefix] &3> &a{translation.name} &7- &2{translation.displayName}"
+
+# /sbtr translation create <name>
+sbtr.command.translation.create.loading: "[$sbtr.prefix] Ковиряємо базу даних..."
+sbtr.command.translation.create.exists: "[$sbtr.prefix] Переклад з назвою &c{name} &fвже існує."
+sbtr.command.translation.create.success: "[$sbtr.prefix] Переклад &a{translation.displayName} &fуспішно створено!"
+
+# /sbtr translation delete <name>
+sbtr.command.translation.delete.loading: "[$sbtr.prefix] Ковиряємо базу даних..."
+sbtr.command.translation.delete.success: "[$sbtr.prefix] Переклад &c{translation.displayName} &fуспішно видалено!"
