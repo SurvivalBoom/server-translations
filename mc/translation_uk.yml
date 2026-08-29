@@ -45,6 +45,18 @@ sbapi.command.action.perform.invalid: |
   &c{error}
 sbapi.command.action.perform.run: "$[sbapi.prefix] Виконуємо дію на гравцеві &a{player.name}&f...|"
 
+### ACTIONS ###
+
+sbapi.action.error: |
+  $[sbapi.prefix] Сталась помилка при спробі виконати подію. От халепа!
+  &e{action}
+  &c{error}
+sbapi.action.invalid:
+  $[sbapi.prefix] Сталась помилка при спробі виконати подію. От халепа!
+  &e{action}
+  &c{error}
+
+
 ### MENU ###
 
 sbapi.menu.crash:
